@@ -168,6 +168,7 @@ This workflow automatically deploys the website:
 **Triggers:**
 - Every push to the `main` branch
 - Pull request events (opened, synchronized, reopened, closed)
+- Manual runs, including deployment requests from the daily data update workflow
 
 **Deployment Process:**
 1. Checks out the repository with submodules
