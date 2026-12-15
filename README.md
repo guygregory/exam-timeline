@@ -280,6 +280,8 @@ exam-timeline/
 
 ## Dependencies
 
+Dependabot checks GitHub Actions and npm dependencies monthly and opens pull requests for updates. GitHub Actions updates are grouped together; npm minor and patch updates are grouped, with major updates kept separate. Auto-merge is not enabled by this configuration. Python dependencies are currently installed directly in the workflow and are not managed by Dependabot.
+
 **Python:**
 - `requests` - For HTTP API calls to Microsoft Learn and Credly
 - `openai` - For AI exam recommendations using GitHub Models
